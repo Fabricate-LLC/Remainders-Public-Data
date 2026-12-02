@@ -1,27 +1,5 @@
 [
   {
-    "id": "thanksgiving-us-2026",
-    "category": "Holiday",
-    "localizedNames": {
-      "en": "Thanksgiving Day",
-      "es": "Día de Acción de Gracias",
-      "it": "Giorno del Ringraziamento"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-26",
-    "icon": "fork.knife",
-    "color": "orange",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "A United States holiday centered on gratitude, gathering, and shared meals.",
-      "es": "Un feriado de Estados Unidos centrado en la gratitud, la reunión y las comidas compartidas.",
-      "it": "Una festa statunitense incentrata su gratitudine, ritrovi e pasti condivisi."
-    }
-  },
-  {
     "id": "hanukkah-start-2026",
     "category": "Holiday",
     "localizedNames": {
@@ -371,28 +349,6 @@
       "en": "The 2027 Wimbledon Championships at the All England Lawn Tennis Club run from June 28 through July 11.",
       "es": "El Campeonato de Wimbledon 2027 en el All England Lawn Tennis Club se disputa del 28 de junio al 11 de julio.",
       "it": "I Campionati di Wimbledon 2027 all'All England Lawn Tennis Club si disputano dal 28 giugno all'11 luglio."
-    }
-  },
-  {
-    "id": "focker-in-law-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "Focker-In-Law",
-      "es": "Focker-In-Law",
-      "it": "Focker-In-Law"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-25",
-    "icon": "film.fill",
-    "color": "yellow",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The theatrical release of the new Meet the Parents comedy starring Robert De Niro and Ben Stiller.",
-      "es": "El estreno en cines de la nueva comedia de la saga Meet the Parents protagonizada por Robert De Niro y Ben Stiller.",
-      "it": "L'uscita nelle sale della nuova commedia della serie Meet the Parents con Robert De Niro e Ben Stiller."
     }
   },
   {
@@ -814,28 +770,6 @@
     }
   },
   {
-    "id": "hela-of-mice-and-magic-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "Hela: of Mice & Magic",
-      "es": "Hela: of Mice & Magic",
-      "it": "Hela: of Mice & Magic"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-01",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation 5 release of the cooperative adventure Hela: of Mice & Magic.",
-      "es": "El lanzamiento previsto para PlayStation 5 de la aventura cooperativa Hela: of Mice & Magic.",
-      "it": "L'uscita prevista per PlayStation 5 dell'avventura cooperativa Hela: of Mice & Magic."
-    }
-  },
-  {
     "id": "xenoblade-chronicles-3-switch-2-2026",
     "category": "Game",
     "localizedNames": {
@@ -921,28 +855,6 @@
       "en": "The global Prime Video premiere of Amazon MGM Studios' holiday action comedy The Man with the Bag.",
       "es": "El estreno mundial en Prime Video de la comedia de acción navideña The Man with the Bag, de Amazon MGM Studios.",
       "it": "La prima mondiale su Prime Video della commedia d'azione natalizia The Man with the Bag di Amazon MGM Studios."
-    }
-  },
-  {
-    "id": "hexed-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "Hexed",
-      "es": "Hechizada",
-      "it": "Stregata"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-25",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled theatrical release of Walt Disney Animation Studios' Hexed.",
-      "es": "El estreno cinematográfico previsto de Hechizada, de Walt Disney Animation Studios.",
-      "it": "L'uscita cinematografica prevista di Stregata dei Walt Disney Animation Studios."
     }
   },
   {
@@ -1037,9 +949,9 @@
     "id": "a-minecraft-sequel-2027",
     "category": "Movie",
     "localizedNames": {
-      "en": "A Minecraft Sequel",
-      "es": "A Minecraft Sequel",
-      "it": "A Minecraft Sequel"
+      "en": "A Minecraft Movie Squared",
+      "es": "A Minecraft Movie Squared",
+      "it": "A Minecraft Movie Squared"
     },
     "allDay": true,
     "dueDate": "2027-07-23",
@@ -1050,18 +962,18 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of A Minecraft Sequel.",
-      "es": "Estreno en cines previsto de A Minecraft Sequel.",
-      "it": "Uscita cinematografica prevista di A Minecraft Sequel."
+      "en": "The scheduled theatrical release of A Minecraft Movie Squared.",
+      "es": "Estreno en cines previsto de A Minecraft Movie Squared.",
+      "it": "Uscita cinematografica prevista di A Minecraft Movie Squared."
     }
   },
   {
     "id": "a-quiet-place-part-3-2027",
     "category": "Movie",
     "localizedNames": {
-      "en": "A Quiet Place Part 3",
-      "es": "A Quiet Place Part 3",
-      "it": "A Quiet Place Part 3"
+      "en": "A Quiet Place Part III",
+      "es": "A Quiet Place Part III",
+      "it": "A Quiet Place Part III"
     },
     "allDay": true,
     "dueDate": "2027-07-30",
@@ -1072,9 +984,9 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of A Quiet Place Part 3.",
-      "es": "Estreno en cines previsto de A Quiet Place Part 3.",
-      "it": "Uscita cinematografica prevista di A Quiet Place Part 3."
+      "en": "The scheduled theatrical release of A Quiet Place Part III.",
+      "es": "Estreno en cines previsto de A Quiet Place Part III.",
+      "it": "Uscita cinematografica prevista di A Quiet Place Part III."
     }
   },
   {
@@ -1276,28 +1188,6 @@
     }
   },
   {
-    "id": "the-further-mis-adventures-of-cliff-booth-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "The Further Mis-Adventures of Cliff Booth",
-      "es": "The Further Mis-Adventures of Cliff Booth",
-      "it": "The Further Mis-Adventures of Cliff Booth"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-25",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The start of the film's exclusive global IMAX theatrical run, ahead of its Netflix debut.",
-      "es": "El inicio de la exhibición cinematográfica mundial exclusiva en IMAX, antes de su estreno en Netflix.",
-      "it": "L'inizio dell'uscita cinematografica mondiale esclusiva in IMAX, prima del debutto su Netflix."
-    }
-  },
-  {
     "id": "man-of-tomorrow-2027",
     "category": "Movie",
     "localizedNames": {
@@ -1410,72 +1300,6 @@
   {
     "category": "Game",
     "localizedNames": {
-      "en": "Azur Promilia",
-      "es": "Azur Promilia",
-      "it": "Azur Promilia"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-26",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Scheduled launch of Azur Promilia in Japan on PC, iOS, and Android.",
-      "es": "Lanzamiento previsto de Azur Promilia en Japón para PC, iOS y Android.",
-      "it": "Uscita prevista di Azur Promilia in Giappone per PC, iOS e Android."
-    },
-    "id": "azur-promilia-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
-      "en": "GrimKeep",
-      "es": "GrimKeep",
-      "it": "GrimKeep"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-30",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation release of GrimKeep.",
-      "es": "El lanzamiento previsto de GrimKeep para PlayStation.",
-      "it": "L'uscita prevista di GrimKeep per PlayStation."
-    },
-    "id": "grimkeep-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
-      "en": "Rhythm Doctor",
-      "es": "Rhythm Doctor",
-      "it": "Rhythm Doctor"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-01",
-    "icon": "gamecontroller.fill",
-    "color": "red",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled Nintendo release of Rhythm Doctor.",
-      "es": "El lanzamiento previsto de Rhythm Doctor para Nintendo.",
-      "it": "L'uscita prevista di Rhythm Doctor per Nintendo."
-    },
-    "id": "rhythm-doctor-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
       "en": "Blind Descent",
       "es": "Blind Descent",
       "it": "Blind Descent"
@@ -1542,94 +1366,6 @@
   {
     "category": "Game",
     "localizedNames": {
-      "en": "KuloNiku: Bowl Up!",
-      "es": "KuloNiku: Bowl Up!",
-      "it": "KuloNiku: Bowl Up!"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-25",
-    "icon": "gamecontroller.fill",
-    "color": "red",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled Nintendo release of KuloNiku: Bowl Up!.",
-      "es": "El lanzamiento previsto de KuloNiku: Bowl Up! para Nintendo.",
-      "it": "L'uscita prevista di KuloNiku: Bowl Up! per Nintendo."
-    },
-    "id": "kuloniku-bowl-up-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
-      "en": "Station to Station",
-      "es": "Station to Station",
-      "it": "Station to Station"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-26",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation release of Station to Station.",
-      "es": "El lanzamiento previsto de Station to Station para PlayStation.",
-      "it": "L'uscita prevista di Station to Station per PlayStation."
-    },
-    "id": "station-to-station-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
-      "en": "Grime II",
-      "es": "Grime II",
-      "it": "Grime II"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-27",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation release of Grime II.",
-      "es": "El lanzamiento previsto de Grime II para PlayStation.",
-      "it": "L'uscita prevista di Grime II per PlayStation."
-    },
-    "id": "grime-ii-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
-      "en": "MR. ELEVATOR",
-      "es": "MR. ELEVATOR",
-      "it": "MR. ELEVATOR"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-27",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation release of MR. ELEVATOR.",
-      "es": "El lanzamiento previsto de MR. ELEVATOR para PlayStation.",
-      "it": "L'uscita prevista di MR. ELEVATOR per PlayStation."
-    },
-    "id": "mr-elevator-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
       "en": "The Great Villainess: Strategy of Lily",
       "es": "The Great Villainess: Strategy of Lily",
       "it": "The Great Villainess: Strategy of Lily"
@@ -1670,50 +1406,6 @@
       "it": "Uscita prevista di Elements Destiny per PlayStation."
     },
     "id": "elements-destiny-2026"
-  },
-  {
-    "id": "marupoyo-the-round-chicks-adventure-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "Marupoyo: The Round Chick's Adventure",
-      "es": "Marupoyo: The Round Chick's Adventure",
-      "it": "Marupoyo: The Round Chick's Adventure"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-26",
-    "icon": "gamecontroller.fill",
-    "color": "red",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled Nintendo Switch release of Marupoyo: The Round Chick's Adventure, playable on Nintendo Switch 2.",
-      "es": "El lanzamiento previsto de Marupoyo: The Round Chick's Adventure para Nintendo Switch, compatible con Nintendo Switch 2.",
-      "it": "L'uscita prevista di Marupoyo: The Round Chick's Adventure per Nintendo Switch, compatibile con Nintendo Switch 2."
-    }
-  },
-  {
-    "id": "arkheron-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "Arkheron",
-      "es": "Arkheron",
-      "it": "Arkheron"
-    },
-    "allDay": true,
-    "dueDate": "2026-11-27",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation 5 release of Arkheron.",
-      "es": "El lanzamiento previsto de Arkheron para PlayStation 5.",
-      "it": "L'uscita prevista di Arkheron per PlayStation 5."
-    }
   },
   {
     "id": "edge-of-memories-2026",
@@ -2574,14 +2266,15 @@
     }
   },
   {
+    "id": "bad-day-2026",
     "category": "Movie",
     "localizedNames": {
-      "en": "A Good Little Soldier",
-      "es": "A Good Little Soldier",
-      "it": "A Good Little Soldier"
+      "en": "Bad Day",
+      "es": "Bad Day",
+      "it": "Bad Day"
     },
     "allDay": true,
-    "dueDate": "2026-11-25",
+    "dueDate": "2026-12-11",
     "icon": "film.fill",
     "color": "purple",
     "repeatEvent": "Never",
@@ -2589,21 +2282,21 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of A Good Little Soldier.",
-      "es": "El estreno cinematográfico previsto de A Good Little Soldier.",
-      "it": "L'uscita cinematografica prevista di A Good Little Soldier."
-    },
-    "id": "a-good-little-soldier-2026"
+      "en": "Streaming premiere of Bad Day on Netflix.",
+      "es": "Estreno de Bad Day en Netflix.",
+      "it": "Debutto in streaming di Bad Day su Netflix."
+    }
   },
   {
+    "id": "ink-2026",
     "category": "Movie",
     "localizedNames": {
-      "en": "Forty Love",
-      "es": "Forty Love",
-      "it": "Forty Love"
+      "en": "Ink",
+      "es": "Ink",
+      "it": "Ink"
     },
     "allDay": true,
-    "dueDate": "2026-11-25",
+    "dueDate": "2026-12-11",
     "icon": "film.fill",
     "color": "purple",
     "repeatEvent": "Never",
@@ -2611,21 +2304,21 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of Forty Love.",
-      "es": "El estreno cinematográfico previsto de Forty Love.",
-      "it": "L'uscita cinematografica prevista di Forty Love."
-    },
-    "id": "forty-love-2026"
+      "en": "Scheduled limited U.S. theatrical release of Ink.",
+      "es": "Estreno previsto de Ink en cines seleccionados de Estados Unidos.",
+      "it": "Uscita prevista di Ink in alcune sale statunitensi."
+    }
   },
   {
+    "id": "children-of-blood-and-bone-2027",
     "category": "Movie",
     "localizedNames": {
-      "en": "Hershey",
-      "es": "Hershey",
-      "it": "Hershey"
+      "en": "Children of Blood and Bone",
+      "es": "Children of Blood and Bone",
+      "it": "Children of Blood and Bone"
     },
     "allDay": true,
-    "dueDate": "2026-11-25",
+    "dueDate": "2027-01-15",
     "icon": "film.fill",
     "color": "purple",
     "repeatEvent": "Never",
@@ -2633,21 +2326,21 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of Hershey.",
-      "es": "El estreno cinematográfico previsto de Hershey.",
-      "it": "L'uscita cinematografica prevista di Hershey."
-    },
-    "id": "hershey-2026"
+      "en": "Scheduled U.S. theatrical release of Children of Blood and Bone.",
+      "es": "Estreno previsto de Children of Blood and Bone en los cines de Estados Unidos.",
+      "it": "Uscita prevista di Children of Blood and Bone nelle sale statunitensi."
+    }
   },
   {
+    "id": "the-beekeeper-2-2027",
     "category": "Movie",
     "localizedNames": {
-      "en": "Lilo & Scratch",
-      "es": "Lilo & Scratch",
-      "it": "Lilo & Scratch"
+      "en": "The Beekeeper 2",
+      "es": "The Beekeeper 2",
+      "it": "The Beekeeper 2"
     },
     "allDay": true,
-    "dueDate": "2026-11-25",
+    "dueDate": "2027-01-15",
     "icon": "film.fill",
     "color": "purple",
     "repeatEvent": "Never",
@@ -2655,21 +2348,21 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of Lilo & Scratch.",
-      "es": "El estreno cinematográfico previsto de Lilo & Scratch.",
-      "it": "L'uscita cinematografica prevista di Lilo & Scratch."
-    },
-    "id": "lilo-scratch-2026"
+      "en": "Scheduled U.S. theatrical release of The Beekeeper 2.",
+      "es": "Estreno previsto de The Beekeeper 2 en los cines de Estados Unidos.",
+      "it": "Uscita prevista di The Beekeeper 2 nelle sale statunitensi."
+    }
   },
   {
+    "id": "slayground-2027",
     "category": "Movie",
     "localizedNames": {
-      "en": "Way of the Warrior Kid",
-      "es": "Way of the Warrior Kid",
-      "it": "Way of the Warrior Kid"
+      "en": "Slayground",
+      "es": "Slayground",
+      "it": "Slayground"
     },
     "allDay": true,
-    "dueDate": "2026-11-25",
+    "dueDate": "2027-01-29",
     "icon": "film.fill",
     "color": "purple",
     "repeatEvent": "Never",
@@ -2677,21 +2370,21 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of Way of the Warrior Kid.",
-      "es": "El estreno cinematográfico previsto de Way of the Warrior Kid.",
-      "it": "L'uscita cinematografica prevista di Way of the Warrior Kid."
-    },
-    "id": "way-of-the-warrior-kid-2026"
+      "en": "Scheduled U.S. theatrical release of Slayground.",
+      "es": "Estreno previsto de Slayground en los cines de Estados Unidos.",
+      "it": "Uscita prevista di Slayground nelle sale statunitensi."
+    }
   },
   {
+    "id": "k-pop-the-debut-2027",
     "category": "Movie",
     "localizedNames": {
-      "en": "A December Tale 2: The Lost Letter",
-      "es": "A December Tale 2: The Lost Letter",
-      "it": "A December Tale 2: The Lost Letter"
+      "en": "K-POP: The Debut",
+      "es": "K-POP: The Debut",
+      "it": "K-POP: The Debut"
     },
     "allDay": true,
-    "dueDate": "2026-11-26",
+    "dueDate": "2027-02-26",
     "icon": "film.fill",
     "color": "purple",
     "repeatEvent": "Never",
@@ -2699,21 +2392,21 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of A December Tale 2: The Lost Letter.",
-      "es": "El estreno cinematográfico previsto de A December Tale 2: The Lost Letter.",
-      "it": "L'uscita cinematografica prevista di A December Tale 2: The Lost Letter."
-    },
-    "id": "a-december-tale-2-the-lost-letter-2026"
+      "en": "Scheduled U.S. theatrical release of K-POP: The Debut.",
+      "es": "Estreno previsto de K-POP: The Debut en los cines de Estados Unidos.",
+      "it": "Uscita prevista di K-POP: The Debut nelle sale statunitensi."
+    }
   },
   {
+    "id": "day-drinker-2027",
     "category": "Movie",
     "localizedNames": {
-      "en": "Brunello: The Gracious Visionary",
-      "es": "Brunello: The Gracious Visionary",
-      "it": "Brunello: The Gracious Visionary"
+      "en": "Day Drinker",
+      "es": "Day Drinker",
+      "it": "Day Drinker"
     },
     "allDay": true,
-    "dueDate": "2026-11-26",
+    "dueDate": "2027-03-26",
     "icon": "film.fill",
     "color": "purple",
     "repeatEvent": "Never",
@@ -2721,21 +2414,21 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of Brunello: The Gracious Visionary.",
-      "es": "El estreno cinematográfico previsto de Brunello: The Gracious Visionary.",
-      "it": "L'uscita cinematografica prevista di Brunello: The Gracious Visionary."
-    },
-    "id": "brunello-the-gracious-visionary-2026"
+      "en": "Scheduled U.S. theatrical release of Day Drinker.",
+      "es": "Estreno previsto de Day Drinker en los cines de Estados Unidos.",
+      "it": "Uscita prevista di Day Drinker nelle sale statunitensi."
+    }
   },
   {
+    "id": "shrek-5-2027",
     "category": "Movie",
     "localizedNames": {
-      "en": "Club Kid",
-      "es": "Club Kid",
-      "it": "Club Kid"
+      "en": "Shrek 5",
+      "es": "Shrek 5",
+      "it": "Shrek 5"
     },
     "allDay": true,
-    "dueDate": "2026-11-26",
+    "dueDate": "2027-06-30",
     "icon": "film.fill",
     "color": "purple",
     "repeatEvent": "Never",
@@ -2743,21 +2436,21 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of Club Kid.",
-      "es": "El estreno cinematográfico previsto de Club Kid.",
-      "it": "L'uscita cinematografica prevista di Club Kid."
-    },
-    "id": "club-kid-2026"
+      "en": "Scheduled U.S. theatrical release of Shrek 5.",
+      "es": "Estreno previsto de Shrek 5 en los cines de Estados Unidos.",
+      "it": "Uscita prevista di Shrek 5 nelle sale statunitensi."
+    }
   },
   {
+    "id": "the-mummy-book-of-the-dead-2027",
     "category": "Movie",
     "localizedNames": {
-      "en": "Crazy Christmas",
-      "es": "Crazy Christmas",
-      "it": "Crazy Christmas"
+      "en": "The Mummy: Book of the Dead",
+      "es": "The Mummy: Book of the Dead",
+      "it": "The Mummy: Book of the Dead"
     },
     "allDay": true,
-    "dueDate": "2026-11-26",
+    "dueDate": "2027-10-15",
     "icon": "film.fill",
     "color": "purple",
     "repeatEvent": "Never",
@@ -2765,98 +2458,339 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of Crazy Christmas.",
-      "es": "El estreno cinematográfico previsto de Crazy Christmas.",
-      "it": "L'uscita cinematografica prevista di Crazy Christmas."
-    },
-    "id": "crazy-christmas-2026"
+      "en": "Scheduled U.S. theatrical release of The Mummy: Book of the Dead.",
+      "es": "Estreno previsto de The Mummy: Book of the Dead en los cines de Estados Unidos.",
+      "it": "Uscita prevista di The Mummy: Book of the Dead nelle sale statunitensi."
+    }
   },
   {
-    "category": "Movie",
+    "id": "coral-island-switch-2-2026",
+    "category": "Game",
     "localizedNames": {
-      "en": "Father, Son and the Price of Resistance",
-      "es": "Father, Son and the Price of Resistance",
-      "it": "Father, Son and the Price of Resistance"
+      "en": "Coral Island",
+      "es": "Coral Island",
+      "it": "Coral Island"
     },
     "allDay": true,
-    "dueDate": "2026-11-26",
-    "icon": "film.fill",
-    "color": "purple",
+    "dueDate": "2026-12-07",
+    "icon": "gamecontroller.fill",
+    "color": "red",
     "repeatEvent": "Never",
     "notifications": false,
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of Father, Son and the Price of Resistance.",
-      "es": "El estreno cinematográfico previsto de Father, Son and the Price of Resistance.",
-      "it": "L'uscita cinematografica prevista di Father, Son and the Price of Resistance."
-    },
-    "id": "father-son-and-the-price-of-resistance-2026"
+      "en": "Scheduled release of Coral Island for Nintendo Switch 2.",
+      "es": "Lanzamiento previsto de Coral Island para Nintendo Switch 2.",
+      "it": "Uscita prevista di Coral Island per Nintendo Switch 2."
+    }
   },
   {
-    "category": "Movie",
+    "id": "mouse-work-2026",
+    "category": "Game",
     "localizedNames": {
-      "en": "Focker-in-Law",
-      "es": "Focker-in-Law",
-      "it": "Focker-in-Law"
+      "en": "Mouse Work",
+      "es": "Mouse Work",
+      "it": "Mouse Work"
     },
     "allDay": true,
-    "dueDate": "2026-11-26",
-    "icon": "film.fill",
-    "color": "purple",
+    "dueDate": "2026-12-07",
+    "icon": "gamecontroller.fill",
+    "color": "red",
     "repeatEvent": "Never",
     "notifications": false,
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of Focker-in-Law.",
-      "es": "El estreno cinematográfico previsto de Focker-in-Law.",
-      "it": "L'uscita cinematografica prevista di Focker-in-Law."
-    },
-    "id": "focker-in-law-2-2026"
+      "en": "Scheduled release of Mouse Work for Nintendo Switch 2.",
+      "es": "Lanzamiento previsto de Mouse Work para Nintendo Switch 2.",
+      "it": "Uscita prevista di Mouse Work per Nintendo Switch 2."
+    }
   },
   {
-    "category": "Movie",
+    "id": "ancestors-the-humankind-odyssey-switch-2-2026",
+    "category": "Game",
     "localizedNames": {
-      "en": "From Inside Out – The Architecture of Peter Zumthor",
-      "es": "From Inside Out – The Architecture of Peter Zumthor",
-      "it": "From Inside Out – The Architecture of Peter Zumthor"
+      "en": "Ancestors: The Humankind Odyssey",
+      "es": "Ancestors: The Humankind Odyssey",
+      "it": "Ancestors: The Humankind Odyssey"
     },
     "allDay": true,
-    "dueDate": "2026-11-26",
-    "icon": "film.fill",
-    "color": "purple",
+    "dueDate": "2026-12-08",
+    "icon": "gamecontroller.fill",
+    "color": "red",
     "repeatEvent": "Never",
     "notifications": false,
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of From Inside Out – The Architecture of Peter Zumthor.",
-      "es": "El estreno cinematográfico previsto de From Inside Out – The Architecture of Peter Zumthor.",
-      "it": "L'uscita cinematografica prevista di From Inside Out – The Architecture of Peter Zumthor."
-    },
-    "id": "from-inside-out-the-architecture-of-peter-zumthor-2026"
+      "en": "Scheduled release of Ancestors: The Humankind Odyssey for Nintendo Switch 2.",
+      "es": "Lanzamiento previsto de Ancestors: The Humankind Odyssey para Nintendo Switch 2.",
+      "it": "Uscita prevista di Ancestors: The Humankind Odyssey per Nintendo Switch 2."
+    }
   },
   {
-    "category": "Movie",
+    "id": "guns-of-eschaton-2026",
+    "category": "Game",
     "localizedNames": {
-      "en": "I Am Martin Parr",
-      "es": "I Am Martin Parr",
-      "it": "I Am Martin Parr"
+      "en": "Guns of Eschaton",
+      "es": "Guns of Eschaton",
+      "it": "Guns of Eschaton"
     },
     "allDay": true,
-    "dueDate": "2026-11-26",
-    "icon": "film.fill",
-    "color": "purple",
+    "dueDate": "2026-12-08",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
     "repeatEvent": "Never",
     "notifications": false,
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled theatrical release of I Am Martin Parr.",
-      "es": "El estreno cinematográfico previsto de I Am Martin Parr.",
-      "it": "L'uscita cinematografica prevista di I Am Martin Parr."
+      "en": "Scheduled release of Guns of Eschaton for PlayStation 5.",
+      "es": "Lanzamiento previsto de Guns of Eschaton para PlayStation 5.",
+      "it": "Uscita prevista di Guns of Eschaton per PlayStation 5."
+    }
+  },
+  {
+    "id": "riders-republic-switch-2-2026",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Riders Republic",
+      "es": "Riders Republic",
+      "it": "Riders Republic"
     },
-    "id": "i-am-martin-parr-2026"
+    "allDay": true,
+    "dueDate": "2026-12-09",
+    "icon": "gamecontroller.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled release of Riders Republic for Nintendo Switch 2.",
+      "es": "Lanzamiento previsto de Riders Republic para Nintendo Switch 2.",
+      "it": "Uscita prevista di Riders Republic per Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "wish-upon-a-llama-2026",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Wish Upon A Llama",
+      "es": "Wish Upon A Llama",
+      "it": "Wish Upon A Llama"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-09",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled release of Wish Upon A Llama for PlayStation 4, PlayStation 5, and Nintendo Switch.",
+      "es": "Lanzamiento previsto de Wish Upon A Llama para PlayStation 4, PlayStation 5 y Nintendo Switch.",
+      "it": "Uscita prevista di Wish Upon A Llama per PlayStation 4, PlayStation 5 e Nintendo Switch."
+    }
+  },
+  {
+    "id": "aeruta-2026",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Aeruta",
+      "es": "Aeruta",
+      "it": "Aeruta"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-10",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled release of Aeruta for PlayStation 4, PlayStation 5, and Nintendo Switch.",
+      "es": "Lanzamiento previsto de Aeruta para PlayStation 4, PlayStation 5 y Nintendo Switch.",
+      "it": "Uscita prevista di Aeruta per PlayStation 4, PlayStation 5 e Nintendo Switch."
+    }
+  },
+  {
+    "id": "titan-quest-ii-ps5-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Titan Quest II",
+      "es": "Titan Quest II",
+      "it": "Titan Quest II"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-19",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled release of Titan Quest II for PlayStation 5.",
+      "es": "Lanzamiento previsto de Titan Quest II para PlayStation 5.",
+      "it": "Uscita prevista di Titan Quest II per PlayStation 5."
+    }
+  },
+  {
+    "id": "astonishia-story-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Astonishia Story",
+      "es": "Astonishia Story",
+      "it": "Astonishia Story"
+    },
+    "allDay": true,
+    "dueDate": "2027-02-11",
+    "icon": "gamecontroller.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled release of Astonishia Story for Nintendo Switch.",
+      "es": "Lanzamiento previsto de Astonishia Story para Nintendo Switch.",
+      "it": "Uscita prevista di Astonishia Story per Nintendo Switch."
+    }
+  },
+  {
+    "id": "kirby-and-the-world-beyond-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Kirby and the World Beyond",
+      "es": "Kirby and the World Beyond",
+      "it": "Kirby and the World Beyond"
+    },
+    "allDay": true,
+    "dueDate": "2027-03-04",
+    "icon": "gamecontroller.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled release of Kirby and the World Beyond for Nintendo Switch 2.",
+      "es": "Lanzamiento previsto de Kirby and the World Beyond para Nintendo Switch 2.",
+      "it": "Uscita prevista di Kirby and the World Beyond per Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "my-arms-are-longer-now-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "My Arms Are Longer Now",
+      "es": "My Arms Are Longer Now",
+      "it": "My Arms Are Longer Now"
+    },
+    "allDay": true,
+    "dueDate": "2027-03-11",
+    "icon": "gamecontroller.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled release of My Arms Are Longer Now for Nintendo Switch and Nintendo Switch 2.",
+      "es": "Lanzamiento previsto de My Arms Are Longer Now para Nintendo Switch y Nintendo Switch 2.",
+      "it": "Uscita prevista di My Arms Are Longer Now per Nintendo Switch e Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "the-game-awards-2026",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "The Game Awards",
+      "es": "The Game Awards",
+      "it": "The Game Awards"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-10",
+    "icon": "star.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Video game awards ceremony at the Peacock Theater in Los Angeles.",
+      "es": "Ceremonia de premios de videojuegos en el Peacock Theater de Los Ángeles.",
+      "it": "Cerimonia di premiazione dei videogiochi al Peacock Theater di Los Angeles."
+    }
+  },
+  {
+    "id": "nhl-winter-classic-2026",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "NHL Winter Classic",
+      "es": "Clásico de Invierno de la NHL",
+      "it": "Winter Classic della NHL"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-31",
+    "icon": "sportscourt.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The Utah Mammoth host the Colorado Avalanche in an outdoor NHL game at Rice-Eccles Stadium in Salt Lake City.",
+      "es": "Utah Mammoth recibe a Colorado Avalanche en un partido de la NHL al aire libre en el estadio Rice-Eccles de Salt Lake City.",
+      "it": "Gli Utah Mammoth ospitano i Colorado Avalanche in una partita all’aperto della NHL al Rice-Eccles Stadium di Salt Lake City."
+    }
+  },
+  {
+    "id": "icc-mens-cricket-world-cup-opening-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "ICC Men's Cricket World Cup Begins",
+      "es": "Comienza la Copa Mundial Masculina de Críquet de la ICC",
+      "it": "Inizia la Coppa del Mondo maschile di cricket dell’ICC"
+    },
+    "allDay": true,
+    "dueDate": "2027-10-02",
+    "icon": "sportscourt.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Opening day of the 2027 ICC Men's Cricket World Cup, hosted by South Africa, Zimbabwe, and Namibia.",
+      "es": "Jornada inaugural de la Copa Mundial Masculina de Críquet de la ICC de 2027, organizada por Sudáfrica, Zimbabue y Namibia.",
+      "it": "Giornata inaugurale della Coppa del Mondo maschile di cricket dell’ICC 2027, ospitata da Sudafrica, Zimbabwe e Namibia."
+    }
+  },
+  {
+    "id": "icc-mens-cricket-world-cup-final-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "ICC Men's Cricket World Cup Final",
+      "es": "Final de la Copa Mundial Masculina de Críquet de la ICC",
+      "it": "Finale della Coppa del Mondo maschile di cricket dell’ICC"
+    },
+    "allDay": true,
+    "dueDate": "2027-11-21",
+    "icon": "sportscourt.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The 2027 ICC Men's Cricket World Cup final in Johannesburg, South Africa.",
+      "es": "Final de la Copa Mundial Masculina de Críquet de la ICC de 2027 en Johannesburgo, Sudáfrica.",
+      "it": "Finale della Coppa del Mondo maschile di cricket dell’ICC 2027 a Johannesburg, in Sudafrica."
+    }
   }
 ]
