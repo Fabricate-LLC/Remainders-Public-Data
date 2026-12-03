@@ -836,28 +836,6 @@
     }
   },
   {
-    "id": "the-man-with-the-bag-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "The Man with the Bag",
-      "es": "The Man with the Bag",
-      "it": "The Man with the Bag"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-02",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The global Prime Video premiere of Amazon MGM Studios' holiday action comedy The Man with the Bag.",
-      "es": "El estreno mundial en Prime Video de la comedia de acción navideña The Man with the Bag, de Amazon MGM Studios.",
-      "it": "La prima mondiale su Prime Video della commedia d'azione natalizia The Man with the Bag di Amazon MGM Studios."
-    }
-  },
-  {
     "id": "ray-gunn-2026",
     "category": "Movie",
     "localizedNames": {
@@ -1232,28 +1210,6 @@
     }
   },
   {
-    "id": "the-ascent-ultimate-edition-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "The Ascent Ultimate Edition",
-      "es": "The Ascent Ultimate Edition",
-      "it": "The Ascent Ultimate Edition"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-02",
-    "icon": "gamecontroller.fill",
-    "color": "red",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled Nintendo Switch 2 release of The Ascent Ultimate Edition in North America.",
-      "es": "El lanzamiento previsto de The Ascent Ultimate Edition para Nintendo Switch 2 en Norteamérica.",
-      "it": "L'uscita prevista di The Ascent Ultimate Edition per Nintendo Switch 2 in Nord America."
-    }
-  },
-  {
     "id": "narnia-the-magicians-nephew-2027",
     "category": "Movie",
     "localizedNames": {
@@ -1300,50 +1256,6 @@
   {
     "category": "Game",
     "localizedNames": {
-      "en": "Blind Descent",
-      "es": "Blind Descent",
-      "it": "Blind Descent"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-02",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation release of Blind Descent.",
-      "es": "El lanzamiento previsto de Blind Descent para PlayStation.",
-      "it": "L'uscita prevista di Blind Descent per PlayStation."
-    },
-    "id": "blind-descent-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
-      "en": "Luma Island",
-      "es": "Luma Island",
-      "it": "Luma Island"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-02",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation release of Luma Island.",
-      "es": "El lanzamiento previsto de Luma Island para PlayStation.",
-      "it": "L'uscita prevista di Luma Island per PlayStation."
-    },
-    "id": "luma-island-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
       "en": "Million Depth",
       "es": "Million Depth",
       "it": "Million Depth"
@@ -1362,28 +1274,6 @@
       "it": "L'uscita prevista di Million Depth per Nintendo."
     },
     "id": "million-depth-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
-      "en": "The Great Villainess: Strategy of Lily",
-      "es": "The Great Villainess: Strategy of Lily",
-      "it": "The Great Villainess: Strategy of Lily"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-02",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation release of The Great Villainess: Strategy of Lily.",
-      "es": "El lanzamiento previsto de The Great Villainess: Strategy of Lily para PlayStation.",
-      "it": "L'uscita prevista di The Great Villainess: Strategy of Lily per PlayStation."
-    },
-    "id": "the-great-villainess-strategy-of-lily-2026"
   },
   {
     "category": "Game",
@@ -2792,5 +2682,467 @@
       "es": "Final de la Copa Mundial Masculina de Críquet de la ICC de 2027 en Johannesburgo, Sudáfrica.",
       "it": "Finale della Coppa del Mondo maschile di cricket dell’ICC 2027 a Johannesburg, in Sudafrica."
     }
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "2m² – Wo ist dein Platz für die Ewigkeit?",
+      "es": "2m² – Wo ist dein Platz für die Ewigkeit?",
+      "it": "2m² – Wo ist dein Platz für die Ewigkeit?"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of 2m² – Wo ist dein Platz für die Ewigkeit?.",
+      "es": "El estreno cinematográfico previsto de 2m² – Wo ist dein Platz für die Ewigkeit?.",
+      "it": "L'uscita cinematografica prevista di 2m² – Wo ist dein Platz für die Ewigkeit?."
+    },
+    "id": "2m-wo-ist-dein-platz-f-r-die-ewigkeit-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Above & Below",
+      "es": "Above & Below",
+      "it": "Above & Below"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Above & Below.",
+      "es": "El estreno cinematográfico previsto de Above & Below.",
+      "it": "L'uscita cinematografica prevista di Above & Below."
+    },
+    "id": "above-below-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Around Paradise",
+      "es": "Around Paradise",
+      "it": "Around Paradise"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Around Paradise.",
+      "es": "El estreno cinematográfico previsto de Around Paradise.",
+      "it": "L'uscita cinematografica prevista di Around Paradise."
+    },
+    "id": "around-paradise-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Ash and Crayons",
+      "es": "Ash and Crayons",
+      "it": "Ash and Crayons"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Ash and Crayons.",
+      "es": "El estreno cinematográfico previsto de Ash and Crayons.",
+      "it": "L'uscita cinematografica prevista di Ash and Crayons."
+    },
+    "id": "ash-and-crayons-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Behemoth!",
+      "es": "Behemoth!",
+      "it": "Behemoth!"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Behemoth!.",
+      "es": "El estreno cinematográfico previsto de Behemoth!.",
+      "it": "L'uscita cinematografica prevista di Behemoth!."
+    },
+    "id": "behemoth-2-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Butterfly Jam",
+      "es": "Butterfly Jam",
+      "it": "Butterfly Jam"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Butterfly Jam.",
+      "es": "El estreno cinematográfico previsto de Butterfly Jam.",
+      "it": "L'uscita cinematografica prevista di Butterfly Jam."
+    },
+    "id": "butterfly-jam-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Club Kid",
+      "es": "Club Kid",
+      "it": "Club Kid"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Club Kid.",
+      "es": "El estreno cinematográfico previsto de Club Kid.",
+      "it": "L'uscita cinematografica prevista di Club Kid."
+    },
+    "id": "club-kid-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Flying Tigers",
+      "es": "Flying Tigers",
+      "it": "Flying Tigers"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Flying Tigers.",
+      "es": "El estreno cinematográfico previsto de Flying Tigers.",
+      "it": "L'uscita cinematografica prevista di Flying Tigers."
+    },
+    "id": "flying-tigers-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Holy Wood Dust",
+      "es": "Holy Wood Dust",
+      "it": "Holy Wood Dust"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Holy Wood Dust.",
+      "es": "El estreno cinematográfico previsto de Holy Wood Dust.",
+      "it": "L'uscita cinematografica prevista di Holy Wood Dust."
+    },
+    "id": "holy-wood-dust-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "It Will Happen Tonight",
+      "es": "It Will Happen Tonight",
+      "it": "It Will Happen Tonight"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of It Will Happen Tonight.",
+      "es": "El estreno cinematográfico previsto de It Will Happen Tonight.",
+      "it": "L'uscita cinematografica prevista di It Will Happen Tonight."
+    },
+    "id": "it-will-happen-tonight-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Music is a Frame",
+      "es": "Music is a Frame",
+      "it": "Music is a Frame"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Music is a Frame.",
+      "es": "El estreno cinematográfico previsto de Music is a Frame.",
+      "it": "L'uscita cinematografica prevista di Music is a Frame."
+    },
+    "id": "music-is-a-frame-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "November 1963",
+      "es": "November 1963",
+      "it": "November 1963"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of November 1963.",
+      "es": "El estreno cinematográfico previsto de November 1963.",
+      "it": "L'uscita cinematografica prevista di November 1963."
+    },
+    "id": "november-1963-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Parallel Tales",
+      "es": "Parallel Tales",
+      "it": "Parallel Tales"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Parallel Tales.",
+      "es": "El estreno cinematográfico previsto de Parallel Tales.",
+      "it": "L'uscita cinematografica prevista di Parallel Tales."
+    },
+    "id": "parallel-tales-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Primetime",
+      "es": "Primetime",
+      "it": "Primetime"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Primetime.",
+      "es": "El estreno cinematográfico previsto de Primetime.",
+      "it": "L'uscita cinematografica prevista di Primetime."
+    },
+    "id": "primetime-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Strike Gold",
+      "es": "Strike Gold",
+      "it": "Strike Gold"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Strike Gold.",
+      "es": "El estreno cinematográfico previsto de Strike Gold.",
+      "it": "L'uscita cinematografica prevista di Strike Gold."
+    },
+    "id": "strike-gold-2026"
+  },
+  {
+    "category": "Game",
+    "localizedNames": {
+      "en": "THYSIASTERY",
+      "es": "THYSIASTERY",
+      "it": "THYSIASTERY"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled PlayStation release of THYSIASTERY.",
+      "es": "El lanzamiento previsto de THYSIASTERY para PlayStation.",
+      "it": "L'uscita prevista di THYSIASTERY per PlayStation."
+    },
+    "id": "thysiastery-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "The Astronaut",
+      "es": "The Astronaut",
+      "it": "The Astronaut"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of The Astronaut.",
+      "es": "El estreno cinematográfico previsto de The Astronaut.",
+      "it": "L'uscita cinematografica prevista di The Astronaut."
+    },
+    "id": "the-astronaut-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "The Bus of Life",
+      "es": "The Bus of Life",
+      "it": "The Bus of Life"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of The Bus of Life.",
+      "es": "El estreno cinematográfico previsto de The Bus of Life.",
+      "it": "L'uscita cinematografica prevista di The Bus of Life."
+    },
+    "id": "the-bus-of-life-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "The King of Kings",
+      "es": "The King of Kings",
+      "it": "The King of Kings"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of The King of Kings.",
+      "es": "El estreno cinematográfico previsto de The King of Kings.",
+      "it": "L'uscita cinematografica prevista di The King of Kings."
+    },
+    "id": "the-king-of-kings-2026"
+  },
+  {
+    "category": "Game",
+    "localizedNames": {
+      "en": "Zero Hour",
+      "es": "Zero Hour",
+      "it": "Zero Hour"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-03",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled PlayStation release of Zero Hour.",
+      "es": "El lanzamiento previsto de Zero Hour para PlayStation.",
+      "it": "L'uscita prevista di Zero Hour per PlayStation."
+    },
+    "id": "zero-hour-2026"
+  },
+  {
+    "category": "Game",
+    "localizedNames": {
+      "en": "Dome Keeper",
+      "es": "Dome Keeper",
+      "it": "Dome Keeper"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-14",
+    "icon": "gamecontroller.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled Nintendo release of Dome Keeper.",
+      "es": "El lanzamiento previsto de Dome Keeper para Nintendo.",
+      "it": "L'uscita prevista di Dome Keeper per Nintendo."
+    },
+    "id": "dome-keeper-2026"
   }
 ]
