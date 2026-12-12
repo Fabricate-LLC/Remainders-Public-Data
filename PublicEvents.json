@@ -1034,6 +1034,28 @@
     }
   },
   {
+    "id": "the-road-of-dust-and-sorrow-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "The Road of Dust and Sorrow",
+      "es": "The Road of Dust and Sorrow",
+      "it": "The Road of Dust and Sorrow"
+    },
+    "allDay": true,
+    "dueDate": "2027-02-19",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled PlayStation 5, Nintendo Switch, and Nintendo Switch 2 release of The Road of Dust and Sorrow.",
+      "es": "El lanzamiento previsto de The Road of Dust and Sorrow para PlayStation 5, Nintendo Switch y Nintendo Switch 2.",
+      "it": "L'uscita prevista di The Road of Dust and Sorrow per PlayStation 5, Nintendo Switch e Nintendo Switch 2."
+    }
+  },
+  {
     "id": "narnia-the-magicians-nephew-2027",
     "category": "Movie",
     "localizedNames": {
@@ -2171,11 +2193,363 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled Nintendo release of Dome Keeper.",
-      "es": "El lanzamiento previsto de Dome Keeper para Nintendo.",
-      "it": "L'uscita prevista di Dome Keeper per Nintendo."
+      "en": "Scheduled release of Dome Keeper for Nintendo Switch and PlayStation 5.",
+      "es": "Lanzamiento previsto de Dome Keeper para Nintendo Switch y PlayStation 5.",
+      "it": "Uscita prevista di Dome Keeper per Nintendo Switch e PlayStation 5."
     },
     "id": "dome-keeper-2026"
+  },
+  {
+    "id": "the-further-mis-adventures-of-cliff-booth-netflix-2026",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "The Further Mis-Adventures of Cliff Booth",
+      "es": "The Further Mis-Adventures of Cliff Booth",
+      "it": "The Further Mis-Adventures of Cliff Booth"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-23",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Streaming premiere of The Further Mis-Adventures of Cliff Booth on Netflix.",
+      "es": "Estreno de The Further Mis-Adventures of Cliff Booth en Netflix.",
+      "it": "Debutto in streaming di The Further Mis-Adventures of Cliff Booth su Netflix."
+    }
+  },
+  {
+    "id": "artificial-2026",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Artificial",
+      "es": "Artificial",
+      "it": "Artificial"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-25",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "U.S. release of Artificial in select theaters.",
+      "es": "Estreno de Artificial en cines seleccionados de Estados Unidos.",
+      "it": "Uscita di Artificial in alcune sale statunitensi."
+    }
+  },
+  {
+    "id": "karoshi-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Karōshi",
+      "es": "Karōshi",
+      "it": "Karōshi"
+    },
+    "allDay": true,
+    "dueDate": "2027-02-05",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled U.S. theatrical release of Karōshi.",
+      "es": "Estreno previsto de Karōshi en los cines de Estados Unidos.",
+      "it": "Uscita prevista di Karōshi nelle sale statunitensi."
+    }
+  },
+  {
+    "id": "beach-read-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Beach Read",
+      "es": "Beach Read",
+      "it": "Beach Read"
+    },
+    "allDay": true,
+    "dueDate": "2027-05-07",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled U.S. theatrical release of Beach Read.",
+      "es": "Estreno previsto de Beach Read en los cines de Estados Unidos.",
+      "it": "Uscita prevista di Beach Read nelle sale statunitensi."
+    }
+  },
+  {
+    "id": "anything-but-ghosts-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Anything But Ghosts",
+      "es": "Anything But Ghosts",
+      "it": "Anything But Ghosts"
+    },
+    "allDay": true,
+    "dueDate": "2027-05-07",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled U.S. theatrical release of Anything But Ghosts.",
+      "es": "Estreno previsto de Anything But Ghosts en los cines de Estados Unidos.",
+      "it": "Uscita prevista di Anything But Ghosts nelle sale statunitensi."
+    }
+  },
+  {
+    "id": "the-catch-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "The Catch",
+      "es": "The Catch",
+      "it": "The Catch"
+    },
+    "allDay": true,
+    "dueDate": "2027-05-21",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled U.S. theatrical release of The Catch.",
+      "es": "Estreno previsto de The Catch en los cines de Estados Unidos.",
+      "it": "Uscita prevista di The Catch nelle sale statunitensi."
+    }
+  },
+  {
+    "id": "john-rambo-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "John Rambo",
+      "es": "John Rambo",
+      "it": "John Rambo"
+    },
+    "allDay": true,
+    "dueDate": "2027-06-04",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled U.S. theatrical release of John Rambo.",
+      "es": "Estreno previsto de John Rambo en los cines de Estados Unidos.",
+      "it": "Uscita prevista di John Rambo nelle sale statunitensi."
+    }
+  },
+  {
+    "id": "how-to-train-your-dragon-2-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "How to Train Your Dragon 2",
+      "es": "How to Train Your Dragon 2",
+      "it": "How to Train Your Dragon 2"
+    },
+    "allDay": true,
+    "dueDate": "2027-06-11",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled U.S. theatrical release of How to Train Your Dragon 2.",
+      "es": "Estreno previsto de How to Train Your Dragon 2 en los cines de Estados Unidos.",
+      "it": "Uscita prevista di How to Train Your Dragon 2 nelle sale statunitensi."
+    }
+  },
+  {
+    "id": "ravenswatch-switch-2-2026",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Ravenswatch",
+      "es": "Ravenswatch",
+      "it": "Ravenswatch"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-18",
+    "icon": "gamecontroller.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled North American retail release of the physical Nintendo Switch 2 edition of Ravenswatch.",
+      "es": "Lanzamiento previsto en formato físico de Ravenswatch para Nintendo Switch 2 en Norteamérica.",
+      "it": "Uscita prevista in Nord America dell’edizione fisica di Ravenswatch per Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "arizona-sunshine-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Arizona Sunshine",
+      "es": "Arizona Sunshine",
+      "it": "Arizona Sunshine"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-21",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled release of Arizona Sunshine for PlayStation 5 and Nintendo Switch 2.",
+      "es": "Lanzamiento previsto de Arizona Sunshine para PlayStation 5 y Nintendo Switch 2.",
+      "it": "Uscita prevista di Arizona Sunshine per PlayStation 5 e Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "cassette-beasts-2002-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Cassette Beasts 2002",
+      "es": "Cassette Beasts 2002",
+      "it": "Cassette Beasts 2002"
+    },
+    "allDay": true,
+    "dueDate": "2027-03-04",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled release of Cassette Beasts 2002 for PlayStation 5 and Nintendo Switch 2.",
+      "es": "Lanzamiento previsto de Cassette Beasts 2002 para PlayStation 5 y Nintendo Switch 2.",
+      "it": "Uscita prevista di Cassette Beasts 2002 per PlayStation 5 e Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "road-kings-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Road Kings",
+      "es": "Road Kings",
+      "it": "Road Kings"
+    },
+    "allDay": true,
+    "dueDate": "2027-03-11",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled release of Road Kings for PlayStation 5.",
+      "es": "Lanzamiento previsto de Road Kings para PlayStation 5.",
+      "it": "Uscita prevista di Road Kings per PlayStation 5."
+    }
+  },
+  {
+    "id": "showa-american-story-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Showa American Story",
+      "es": "Showa American Story",
+      "it": "Showa American Story"
+    },
+    "allDay": true,
+    "dueDate": "2027-10-28",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Scheduled release of Showa American Story for PlayStation 5.",
+      "es": "Lanzamiento previsto de Showa American Story para PlayStation 5.",
+      "it": "Uscita prevista di Showa American Story per PlayStation 5."
+    }
+  },
+  {
+    "id": "grammy-awards-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "Grammy Awards",
+      "es": "Premios Grammy",
+      "it": "Grammy Awards"
+    },
+    "allDay": true,
+    "dueDate": "2027-02-07",
+    "icon": "mic.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The 69th Grammy Awards ceremony in Los Angeles.",
+      "es": "La 69.ª ceremonia de los Premios Grammy en Los Ángeles.",
+      "it": "La 69ª cerimonia dei Grammy Awards a Los Angeles."
+    }
+  },
+  {
+    "id": "nba-all-star-game-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "NBA All-Star Game",
+      "es": "Partido de las Estrellas de la NBA",
+      "it": "NBA All-Star Game"
+    },
+    "allDay": true,
+    "dueDate": "2027-02-21",
+    "icon": "sportscourt.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The NBA All-Star Game in Phoenix, Arizona.",
+      "es": "Partido de las Estrellas de la NBA en Phoenix, Arizona.",
+      "it": "NBA All-Star Game a Phoenix, in Arizona."
+    }
+  },
+  {
+    "id": "academy-awards-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "Academy Awards",
+      "es": "Premios Óscar",
+      "it": "Premi Oscar"
+    },
+    "allDay": true,
+    "dueDate": "2027-03-14",
+    "icon": "star.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The 99th Oscars ceremony in Hollywood.",
+      "es": "La 99.ª ceremonia de los Premios Óscar en Hollywood.",
+      "it": "La 99ª cerimonia dei Premi Oscar a Hollywood."
+    }
   },
   {
     "category": "Game",
@@ -2259,9 +2633,9 @@
     "primaryReminderSeconds": 0,
     "secondaryReminderSeconds": null,
     "localizedNotes": {
-      "en": "The scheduled PlayStation release of Demon Turf.",
-      "es": "El lanzamiento previsto de Demon Turf para PlayStation.",
-      "it": "L'uscita prevista di Demon Turf per PlayStation."
+      "en": "Scheduled release of Demon Turf for Nintendo Switch 2.",
+      "es": "Lanzamiento previsto de Demon Turf para Nintendo Switch 2.",
+      "it": "Uscita prevista di Demon Turf per Nintendo Switch 2."
     },
     "id": "demon-turf-2026"
   }
