@@ -2638,5 +2638,27 @@
       "it": "Uscita prevista di Demon Turf per Nintendo Switch 2."
     },
     "id": "demon-turf-2026"
+  },
+  {
+    "id": "metroid-ravenous-direct-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "Metroid Ravenous Direct",
+      "es": "Metroid Ravenous Direct",
+      "it": "Metroid Ravenous Direct"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-07",
+    "icon": "play.circle.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Nintendo will share news about Metroid Ravenous in a presentation lasting about 15 minutes at 9 a.m. ET (14:00 UTC).",
+      "es": "Nintendo presentará novedades de Metroid Ravenous en una emisión de unos 15 minutos a las 14:00 UTC.",
+      "it": "Nintendo presenterà le novità di Metroid Ravenous in una trasmissione di circa 15 minuti alle 14:00 UTC."
+    }
   }
 ]
