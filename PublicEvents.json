@@ -440,28 +440,6 @@
     }
   },
   {
-    "id": "path-of-exile-2-ps5-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "Path of Exile 2",
-      "es": "Path of Exile 2",
-      "it": "Path of Exile 2"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-11",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation 5 launch of Path of Exile 2 Version 1.0.",
-      "es": "El lanzamiento previsto de la versión 1.0 de Path of Exile 2 para PlayStation 5.",
-      "it": "Il lancio previsto della versione 1.0 di Path of Exile 2 per PlayStation 5."
-    }
-  },
-  {
     "id": "until-dawn-2-ps5-2027",
     "category": "Game",
     "localizedNames": {
@@ -547,28 +525,6 @@
       "en": "The scheduled PlayStation 5 and Nintendo Switch 2 release of Final Fantasy VII Revelation.",
       "es": "El lanzamiento previsto de Final Fantasy VII Revelation para PlayStation 5 y Nintendo Switch 2.",
       "it": "L'uscita prevista di Final Fantasy VII Revelation per PlayStation 5 e Nintendo Switch 2."
-    }
-  },
-  {
-    "id": "attack-on-titan-3-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "Attack on Titan 3",
-      "es": "Attack on Titan 3",
-      "it": "Attack on Titan 3"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-10",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation 5 and Nintendo Switch 2 release of Attack on Titan 3.",
-      "es": "El lanzamiento previsto de Attack on Titan 3 para PlayStation 5 y Nintendo Switch 2.",
-      "it": "L'uscita prevista di Attack on Titan 3 per PlayStation 5 e Nintendo Switch 2."
     }
   },
   {
@@ -858,28 +814,6 @@
     }
   },
   {
-    "id": "stage-tour-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "Stage Tour",
-      "es": "Stage Tour",
-      "it": "Stage Tour"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-10",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled release of Stage Tour on PlayStation 5 and Nintendo Switch 2.",
-      "es": "Lanzamiento previsto de Stage Tour para PlayStation 5 y Nintendo Switch 2.",
-      "it": "Uscita prevista di Stage Tour per PlayStation 5 e Nintendo Switch 2."
-    }
-  },
-  {
     "id": "danganronpa-2x2-2027",
     "category": "Game",
     "localizedNames": {
@@ -965,28 +899,6 @@
       "en": "The scheduled release of Forza Horizon 6 on PlayStation 5.",
       "es": "Lanzamiento previsto de Forza Horizon 6 para PlayStation 5.",
       "it": "Uscita prevista di Forza Horizon 6 per PlayStation 5."
-    }
-  },
-  {
-    "id": "professor-layton-and-the-new-world-of-steam-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "Professor Layton and the New World of Steam",
-      "es": "Professor Layton and the New World of Steam",
-      "it": "Professor Layton and the New World of Steam"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-10",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled release of Professor Layton and the New World of Steam on Nintendo Switch 2.",
-      "es": "Lanzamiento previsto de Professor Layton and the New World of Steam para Nintendo Switch 2.",
-      "it": "Uscita prevista di Professor Layton and the New World of Steam per Nintendo Switch 2."
     }
   },
   {
@@ -1207,50 +1119,6 @@
       "en": "The scheduled PlayStation 5 and Nintendo Switch 2 release of Witchbrook.",
       "es": "El lanzamiento previsto de Witchbrook para PlayStation 5 y Nintendo Switch 2.",
       "it": "L'uscita prevista di Witchbrook per PlayStation 5 e Nintendo Switch 2."
-    }
-  },
-  {
-    "id": "in-waves-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "In Waves",
-      "es": "In Waves",
-      "it": "In Waves"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-11",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Streaming premiere of In Waves on Netflix.",
-      "es": "Estreno de In Waves en Netflix.",
-      "it": "Debutto in streaming di In Waves su Netflix."
-    }
-  },
-  {
-    "id": "the-debut-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "The Debut",
-      "es": "The Debut",
-      "it": "The Debut"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-11",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Scheduled U.S. theatrical release of The Debut.",
-      "es": "Estreno previsto de The Debut en los cines de Estados Unidos.",
-      "it": "Uscita prevista di The Debut nelle sale statunitensi."
     }
   },
   {
@@ -1518,50 +1386,6 @@
     }
   },
   {
-    "id": "sugardew-island-switch-2-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "Sugardew Island",
-      "es": "Sugardew Island",
-      "it": "Sugardew Island"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-10",
-    "icon": "gamecontroller.fill",
-    "color": "red",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Scheduled release of Sugardew Island for Nintendo Switch 2.",
-      "es": "Lanzamiento previsto de Sugardew Island para Nintendo Switch 2.",
-      "it": "Uscita prevista di Sugardew Island per Nintendo Switch 2."
-    }
-  },
-  {
-    "id": "elements-destiny-switch-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "Elements Destiny",
-      "es": "Elements Destiny",
-      "it": "Elements Destiny"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-15",
-    "icon": "gamecontroller.fill",
-    "color": "red",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Scheduled release of Elements Destiny for Nintendo Switch.",
-      "es": "Lanzamiento previsto de Elements Destiny para Nintendo Switch.",
-      "it": "Uscita prevista di Elements Destiny per Nintendo Switch."
-    }
-  },
-  {
     "id": "romancing-saga-3-destinies-united-2027",
     "category": "Game",
     "localizedNames": {
@@ -1782,50 +1606,6 @@
     }
   },
   {
-    "id": "bad-day-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "Bad Day",
-      "es": "Bad Day",
-      "it": "Bad Day"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-11",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Streaming premiere of Bad Day on Netflix.",
-      "es": "Estreno de Bad Day en Netflix.",
-      "it": "Debutto in streaming di Bad Day su Netflix."
-    }
-  },
-  {
-    "id": "ink-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "Ink",
-      "es": "Ink",
-      "it": "Ink"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-11",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Scheduled limited U.S. theatrical release of Ink.",
-      "es": "Estreno previsto de Ink en cines seleccionados de Estados Unidos.",
-      "it": "Uscita prevista di Ink in alcune sale statunitensi."
-    }
-  },
-  {
     "id": "children-of-blood-and-bone-2027",
     "category": "Movie",
     "localizedNames": {
@@ -1980,28 +1760,6 @@
     }
   },
   {
-    "id": "aeruta-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "Aeruta",
-      "es": "Aeruta",
-      "it": "Aeruta"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-10",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Scheduled release of Aeruta for PlayStation 4, PlayStation 5, and Nintendo Switch.",
-      "es": "Lanzamiento previsto de Aeruta para PlayStation 4, PlayStation 5 y Nintendo Switch.",
-      "it": "Uscita prevista di Aeruta per PlayStation 4, PlayStation 5 e Nintendo Switch."
-    }
-  },
-  {
     "id": "titan-quest-ii-ps5-2027",
     "category": "Game",
     "localizedNames": {
@@ -2090,28 +1848,6 @@
     }
   },
   {
-    "id": "the-game-awards-2026",
-    "category": "Special Event",
-    "localizedNames": {
-      "en": "The Game Awards",
-      "es": "The Game Awards",
-      "it": "The Game Awards"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-10",
-    "icon": "star.fill",
-    "color": "red",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Video game awards ceremony at the Peacock Theater in Los Angeles.",
-      "es": "Ceremonia de premios de videojuegos en el Peacock Theater de Los Ángeles.",
-      "it": "Cerimonia di premiazione dei videogiochi al Peacock Theater di Los Angeles."
-    }
-  },
-  {
     "id": "nhl-winter-classic-2026",
     "category": "Special Event",
     "localizedNames": {
@@ -2176,28 +1912,6 @@
       "es": "Final de la Copa Mundial Masculina de Críquet de la ICC de 2027 en Johannesburgo, Sudáfrica.",
       "it": "Finale della Coppa del Mondo maschile di cricket dell’ICC 2027 a Johannesburg, in Sudafrica."
     }
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
-      "en": "Dome Keeper",
-      "es": "Dome Keeper",
-      "it": "Dome Keeper"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-14",
-    "icon": "gamecontroller.fill",
-    "color": "red",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Scheduled release of Dome Keeper for Nintendo Switch and PlayStation 5.",
-      "es": "Lanzamiento previsto de Dome Keeper para Nintendo Switch y PlayStation 5.",
-      "it": "Uscita prevista di Dome Keeper per Nintendo Switch e PlayStation 5."
-    },
-    "id": "dome-keeper-2026"
   },
   {
     "id": "the-further-mis-adventures-of-cliff-booth-netflix-2026",
@@ -2554,28 +2268,6 @@
   {
     "category": "Game",
     "localizedNames": {
-      "en": "Silver Palace",
-      "es": "Silver Palace",
-      "it": "Silver Palace"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-14",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation release of Silver Palace.",
-      "es": "El lanzamiento previsto de Silver Palace para PlayStation.",
-      "it": "L'uscita prevista di Silver Palace per PlayStation."
-    },
-    "id": "silver-palace-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
       "en": "Haul Yeah!",
       "es": "Haul Yeah!",
       "it": "Haul Yeah!"
@@ -2659,6 +2351,204 @@
       "en": "Nintendo will share news about Metroid Ravenous in a presentation lasting about 15 minutes at 9 a.m. ET (14:00 UTC).",
       "es": "Nintendo presentará novedades de Metroid Ravenous en una emisión de unos 15 minutos a las 14:00 UTC.",
       "it": "Nintendo presenterà le novità di Metroid Ravenous in una trasmissione di circa 15 minuti alle 14:00 UTC."
+    }
+  },
+  {
+    "id": "the-take-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "The Take",
+      "es": "The Take",
+      "it": "The Take"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-15",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The heist film premieres on Netflix in the United States.",
+      "es": "La película de atracos se estrena en Netflix en Estados Unidos.",
+      "it": "Il film sulla rapina debutta su Netflix negli Stati Uniti."
+    }
+  },
+  {
+    "id": "australian-open-main-draw-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "Australian Open",
+      "es": "Abierto de Australia",
+      "it": "Australian Open"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-17",
+    "icon": "sportscourt.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Main draw play begins at Melbourne Park and runs through January 31.",
+      "es": "Los partidos del cuadro principal se disputan en Melbourne Park hasta el 31 de enero.",
+      "it": "Gli incontri del tabellone principale si disputano a Melbourne Park fino al 31 gennaio."
+    }
+  },
+  {
+    "id": "air-bud-returns-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Air Bud Returns",
+      "es": "Air Bud Returns",
+      "it": "Air Bud Returns"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-22",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Air Bud Returns opens in U.S. theaters.",
+      "es": "Air Bud Returns se estrena en los cines de Estados Unidos.",
+      "it": "Air Bud Returns esce nelle sale degli Stati Uniti."
+    }
+  },
+  {
+    "id": "animal-friends-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Animal Friends",
+      "es": "Animal Friends",
+      "it": "Animal Friends"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-22",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Animal Friends opens in U.S. theaters.",
+      "es": "Animal Friends se estrena en los cines de Estados Unidos.",
+      "it": "Animal Friends esce nelle sale degli Stati Uniti."
+    }
+  },
+  {
+    "id": "lords-of-war-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Lords of War",
+      "es": "Lords of War",
+      "it": "Lords of War"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-22",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Lords of War opens in U.S. theaters.",
+      "es": "Lords of War se estrena en los cines de Estados Unidos.",
+      "it": "Lords of War esce nelle sale degli Stati Uniti."
+    }
+  },
+  {
+    "id": "not-alone-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Not Alone",
+      "es": "Not Alone",
+      "it": "Not Alone"
+    },
+    "allDay": true,
+    "dueDate": "2027-04-16",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Not Alone opens in U.S. theaters.",
+      "es": "Not Alone se estrena en los cines de Estados Unidos.",
+      "it": "Not Alone esce nelle sale degli Stati Uniti."
+    }
+  },
+  {
+    "id": "demi-and-the-fractured-dream-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Demi and the Fractured Dream",
+      "es": "Demi and the Fractured Dream",
+      "it": "Demi and the Fractured Dream"
+    },
+    "allDay": true,
+    "dueDate": "2027-02-11",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Demi and the Fractured Dream launches on PlayStation 5, Nintendo Switch and Nintendo Switch 2.",
+      "es": "Demi and the Fractured Dream llega a PlayStation 5, Nintendo Switch y Nintendo Switch 2.",
+      "it": "Demi and the Fractured Dream esce per PlayStation 5, Nintendo Switch e Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "clutch-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "CLUTCH",
+      "es": "CLUTCH",
+      "it": "CLUTCH"
+    },
+    "allDay": true,
+    "dueDate": "2027-03-08",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "CLUTCH launches on PlayStation 5.",
+      "es": "CLUTCH llega a PlayStation 5.",
+      "it": "CLUTCH esce per PlayStation 5."
+    }
+  },
+  {
+    "id": "mr-records-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "MR. RECORDS",
+      "es": "MR. RECORDS",
+      "it": "MR. RECORDS"
+    },
+    "allDay": true,
+    "dueDate": "2027-03-25",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "MR. RECORDS launches on PlayStation 5 and Nintendo Switch 2.",
+      "es": "MR. RECORDS llega a PlayStation 5 y Nintendo Switch 2.",
+      "it": "MR. RECORDS esce per PlayStation 5 e Nintendo Switch 2."
     }
   }
 ]
