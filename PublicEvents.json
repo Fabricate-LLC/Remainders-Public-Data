@@ -2374,5 +2374,203 @@
       "it": "L'uscita prevista di The Precinct per PlayStation."
     },
     "id": "the-precinct-2026"
+  },
+  {
+    "id": "the-take-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "The Take",
+      "es": "The Take",
+      "it": "The Take"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-15",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The heist film premieres on Netflix in the United States.",
+      "es": "La película de atracos se estrena en Netflix en Estados Unidos.",
+      "it": "Il film sulla rapina debutta su Netflix negli Stati Uniti."
+    }
+  },
+  {
+    "id": "australian-open-main-draw-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "Australian Open",
+      "es": "Abierto de Australia",
+      "it": "Australian Open"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-17",
+    "icon": "sportscourt.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Main draw play begins at Melbourne Park and runs through January 31.",
+      "es": "Los partidos del cuadro principal se disputan en Melbourne Park hasta el 31 de enero.",
+      "it": "Gli incontri del tabellone principale si disputano a Melbourne Park fino al 31 gennaio."
+    }
+  },
+  {
+    "id": "air-bud-returns-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Air Bud Returns",
+      "es": "Air Bud Returns",
+      "it": "Air Bud Returns"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-22",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Air Bud Returns opens in U.S. theaters.",
+      "es": "Air Bud Returns se estrena en los cines de Estados Unidos.",
+      "it": "Air Bud Returns esce nelle sale degli Stati Uniti."
+    }
+  },
+  {
+    "id": "animal-friends-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Animal Friends",
+      "es": "Animal Friends",
+      "it": "Animal Friends"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-22",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Animal Friends opens in U.S. theaters.",
+      "es": "Animal Friends se estrena en los cines de Estados Unidos.",
+      "it": "Animal Friends esce nelle sale degli Stati Uniti."
+    }
+  },
+  {
+    "id": "lords-of-war-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Lords of War",
+      "es": "Lords of War",
+      "it": "Lords of War"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-22",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Lords of War opens in U.S. theaters.",
+      "es": "Lords of War se estrena en los cines de Estados Unidos.",
+      "it": "Lords of War esce nelle sale degli Stati Uniti."
+    }
+  },
+  {
+    "id": "not-alone-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Not Alone",
+      "es": "Not Alone",
+      "it": "Not Alone"
+    },
+    "allDay": true,
+    "dueDate": "2027-04-16",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Not Alone opens in U.S. theaters.",
+      "es": "Not Alone se estrena en los cines de Estados Unidos.",
+      "it": "Not Alone esce nelle sale degli Stati Uniti."
+    }
+  },
+  {
+    "id": "demi-and-the-fractured-dream-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Demi and the Fractured Dream",
+      "es": "Demi and the Fractured Dream",
+      "it": "Demi and the Fractured Dream"
+    },
+    "allDay": true,
+    "dueDate": "2027-02-11",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Demi and the Fractured Dream launches on PlayStation 5, Nintendo Switch and Nintendo Switch 2.",
+      "es": "Demi and the Fractured Dream llega a PlayStation 5, Nintendo Switch y Nintendo Switch 2.",
+      "it": "Demi and the Fractured Dream esce per PlayStation 5, Nintendo Switch e Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "clutch-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "CLUTCH",
+      "es": "CLUTCH",
+      "it": "CLUTCH"
+    },
+    "allDay": true,
+    "dueDate": "2027-03-08",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "CLUTCH launches on PlayStation 5.",
+      "es": "CLUTCH llega a PlayStation 5.",
+      "it": "CLUTCH esce per PlayStation 5."
+    }
+  },
+  {
+    "id": "mr-records-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "MR. RECORDS",
+      "es": "MR. RECORDS",
+      "it": "MR. RECORDS"
+    },
+    "allDay": true,
+    "dueDate": "2027-03-25",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "MR. RECORDS launches on PlayStation 5 and Nintendo Switch 2.",
+      "es": "MR. RECORDS llega a PlayStation 5 y Nintendo Switch 2.",
+      "it": "MR. RECORDS esce per PlayStation 5 e Nintendo Switch 2."
+    }
   }
 ]
