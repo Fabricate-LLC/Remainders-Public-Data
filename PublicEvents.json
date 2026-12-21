@@ -2354,6 +2354,28 @@
     }
   },
   {
+    "category": "Game",
+    "localizedNames": {
+      "en": "The Precinct",
+      "es": "The Precinct",
+      "it": "The Precinct"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-17",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled PlayStation release of The Precinct.",
+      "es": "El lanzamiento previsto de The Precinct para PlayStation.",
+      "it": "L'uscita prevista di The Precinct per PlayStation."
+    },
+    "id": "the-precinct-2026"
+  },
+  {
     "id": "the-take-2027",
     "category": "Movie",
     "localizedNames": {
