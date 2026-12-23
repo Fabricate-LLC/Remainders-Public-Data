@@ -154,28 +154,6 @@
     }
   },
   {
-    "id": "avengers-doomsday-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "Avengers: Doomsday",
-      "es": "Vengadores: Doomsday",
-      "it": "Avengers: Doomsday"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-18",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled theatrical release of Marvel Studios' Avengers: Doomsday.",
-      "es": "El estreno cinematográfico previsto de Vengadores: Doomsday, de Marvel Studios.",
-      "it": "L'uscita cinematografica prevista di Avengers: Doomsday dei Marvel Studios."
-    }
-  },
-  {
     "id": "super-bowl-lxi-2027",
     "category": "Special Event",
     "localizedNames": {
@@ -283,28 +261,6 @@
       "en": "The 2027 Wimbledon Championships at the All England Lawn Tennis Club run from June 28 through July 11.",
       "es": "El Campeonato de Wimbledon 2027 en el All England Lawn Tennis Club se disputa del 28 de junio al 11 de julio.",
       "it": "I Campionati di Wimbledon 2027 all'All England Lawn Tennis Club si disputano dal 28 giugno all'11 luglio."
-    }
-  },
-  {
-    "id": "dune-part-three-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "Dune: Part Three",
-      "es": "Dune: Part Three",
-      "it": "Dune: Part Three"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-18",
-    "icon": "film.fill",
-    "color": "orange",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The theatrical release of Denis Villeneuve's third Dune film.",
-      "es": "El estreno en cines de la tercera película de Dune dirigida por Denis Villeneuve.",
-      "it": "L'uscita nelle sale del terzo film di Dune diretto da Denis Villeneuve."
     }
   },
   {
@@ -2090,28 +2046,6 @@
     }
   },
   {
-    "id": "ravenswatch-switch-2-2026",
-    "category": "Game",
-    "localizedNames": {
-      "en": "Ravenswatch",
-      "es": "Ravenswatch",
-      "it": "Ravenswatch"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-18",
-    "icon": "gamecontroller.fill",
-    "color": "red",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Scheduled North American retail release of the physical Nintendo Switch 2 edition of Ravenswatch.",
-      "es": "Lanzamiento previsto en formato físico de Ravenswatch para Nintendo Switch 2 en Norteamérica.",
-      "it": "Uscita prevista in Nord America dell’edizione fisica di Ravenswatch per Nintendo Switch 2."
-    }
-  },
-  {
     "id": "arizona-sunshine-2027",
     "category": "Game",
     "localizedNames": {
@@ -2266,72 +2200,6 @@
     }
   },
   {
-    "category": "Game",
-    "localizedNames": {
-      "en": "Haul Yeah!",
-      "es": "Haul Yeah!",
-      "it": "Haul Yeah!"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-16",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation release of Haul Yeah!.",
-      "es": "El lanzamiento previsto de Haul Yeah! para PlayStation.",
-      "it": "L'uscita prevista di Haul Yeah! per PlayStation."
-    },
-    "id": "haul-yeah-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
-      "en": "Dimensionals",
-      "es": "Dimensionals",
-      "it": "Dimensionals"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-18",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation release of Dimensionals.",
-      "es": "El lanzamiento previsto de Dimensionals para PlayStation.",
-      "it": "L'uscita prevista di Dimensionals per PlayStation."
-    },
-    "id": "dimensionals-2026"
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
-      "en": "Demon Turf",
-      "es": "Demon Turf",
-      "it": "Demon Turf"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-22",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Scheduled release of Demon Turf for Nintendo Switch 2.",
-      "es": "Lanzamiento previsto de Demon Turf para Nintendo Switch 2.",
-      "it": "Uscita prevista di Demon Turf per Nintendo Switch 2."
-    },
-    "id": "demon-turf-2026"
-  },
-  {
     "id": "metroid-ravenous-direct-2027",
     "category": "Special Event",
     "localizedNames": {
@@ -2352,28 +2220,6 @@
       "es": "Nintendo presentará novedades de Metroid Ravenous en una emisión de unos 15 minutos a las 14:00 UTC.",
       "it": "Nintendo presenterà le novità di Metroid Ravenous in una trasmissione di circa 15 minuti alle 14:00 UTC."
     }
-  },
-  {
-    "category": "Game",
-    "localizedNames": {
-      "en": "The Precinct",
-      "es": "The Precinct",
-      "it": "The Precinct"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-17",
-    "icon": "gamecontroller.fill",
-    "color": "blue",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The scheduled PlayStation release of The Precinct.",
-      "es": "El lanzamiento previsto de The Precinct para PlayStation.",
-      "it": "L'uscita prevista di The Precinct per PlayStation."
-    },
-    "id": "the-precinct-2026"
   },
   {
     "id": "the-take-2027",
@@ -2571,6 +2417,94 @@
       "en": "MR. RECORDS launches on PlayStation 5 and Nintendo Switch 2.",
       "es": "MR. RECORDS llega a PlayStation 5 y Nintendo Switch 2.",
       "it": "MR. RECORDS esce per PlayStation 5 e Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "spyro-a-realm-beyond-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Spyro: A Realm Beyond",
+      "es": "Spyro: A Realm Beyond",
+      "it": "Spyro: A Realm Beyond"
+    },
+    "allDay": true,
+    "dueDate": "2027-04-02",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Spyro: A Realm Beyond launches on PlayStation 5 and Nintendo Switch 2.",
+      "es": "Spyro: A Realm Beyond llega a PlayStation 5 y Nintendo Switch 2.",
+      "it": "Spyro: A Realm Beyond esce per PlayStation 5 e Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "chiikawa-the-movie-the-secret-of-the-mermaid-island-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Chiikawa the Movie: The Secret of the Mermaid Island",
+      "es": "Chiikawa the Movie: The Secret of the Mermaid Island",
+      "it": "Chiikawa the Movie: The Secret of the Mermaid Island"
+    },
+    "allDay": true,
+    "dueDate": "2027-04-09",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The first Chiikawa feature film opens in theaters in the United States and Canada.",
+      "es": "El primer largometraje de Chiikawa se estrena en los cines de Estados Unidos y Canadá.",
+      "it": "Il primo lungometraggio di Chiikawa esce nelle sale degli Stati Uniti e del Canada."
+    }
+  },
+  {
+    "id": "roland-garros-main-draw-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "Roland-Garros",
+      "es": "Roland-Garros",
+      "it": "Roland-Garros"
+    },
+    "allDay": true,
+    "dueDate": "2027-05-23",
+    "icon": "sportscourt.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The main draw begins in Paris and runs through June 6.",
+      "es": "Los partidos del cuadro principal se disputan en París hasta el 6 de junio.",
+      "it": "Gli incontri del tabellone principale si disputano a Parigi fino al 6 giugno."
+    }
+  },
+  {
+    "id": "us-open-tennis-main-draw-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "US Open",
+      "es": "Abierto de Estados Unidos",
+      "it": "US Open"
+    },
+    "allDay": true,
+    "dueDate": "2027-08-29",
+    "icon": "sportscourt.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The US Open singles main draw begins in New York and runs through September 12.",
+      "es": "Los partidos de los cuadros principales de individuales se disputan en Nueva York hasta el 12 de septiembre.",
+      "it": "Gli incontri dei tabelloni principali di singolare si disputano a New York fino al 12 settembre."
     }
   }
 ]
