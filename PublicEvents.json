@@ -264,50 +264,6 @@
     }
   },
   {
-    "id": "jumanji-open-world-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "Jumanji: Open World",
-      "es": "Jumanji: Open World",
-      "it": "Jumanji: Open World"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-25",
-    "icon": "film.fill",
-    "color": "green",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The theatrical release of the next Jumanji adventure starring Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan.",
-      "es": "El estreno en cines de la nueva aventura de Jumanji protagonizada por Dwayne Johnson, Jack Black, Kevin Hart y Karen Gillan.",
-      "it": "L'uscita nelle sale della nuova avventura di Jumanji con Dwayne Johnson, Jack Black, Kevin Hart e Karen Gillan."
-    }
-  },
-  {
-    "id": "werwulf-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "Werwulf",
-      "es": "Werwulf",
-      "it": "Werwulf"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-25",
-    "icon": "film.fill",
-    "color": "brown",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "The theatrical release of Robert Eggers' medieval horror film.",
-      "es": "El estreno en cines de la película de terror medieval de Robert Eggers.",
-      "it": "L'uscita nelle sale del film horror medievale di Robert Eggers."
-    }
-  },
-  {
     "id": "uefa-champions-league-final-2027",
     "category": "Special Event",
     "localizedNames": {
@@ -998,7 +954,7 @@
       "it": "Wandering Sword"
     },
     "allDay": true,
-    "dueDate": "2027-01-21",
+    "dueDate": "2027-03-18",
     "icon": "gamecontroller.fill",
     "color": "blue",
     "repeatEvent": "Never",
@@ -1075,50 +1031,6 @@
       "en": "The scheduled PlayStation 5 and Nintendo Switch 2 release of Witchbrook.",
       "es": "El lanzamiento previsto de Witchbrook para PlayStation 5 y Nintendo Switch 2.",
       "it": "L'uscita prevista di Witchbrook per PlayStation 5 e Nintendo Switch 2."
-    }
-  },
-  {
-    "id": "the-angry-birds-movie-3-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "The Angry Birds Movie 3",
-      "es": "The Angry Birds Movie 3",
-      "it": "The Angry Birds Movie 3"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-23",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Scheduled U.S. theatrical release of The Angry Birds Movie 3.",
-      "es": "Estreno previsto de The Angry Birds Movie 3 en los cines de Estados Unidos.",
-      "it": "Uscita prevista di The Angry Birds Movie 3 nelle sale statunitensi."
-    }
-  },
-  {
-    "id": "mr-irrelevant-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "Mr. Irrelevant",
-      "es": "Mr. Irrelevant",
-      "it": "Mr. Irrelevant"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-25",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Scheduled U.S. theatrical release of Mr. Irrelevant.",
-      "es": "Estreno previsto de Mr. Irrelevant en los cines de Estados Unidos.",
-      "it": "Uscita prevista di Mr. Irrelevant nelle sale statunitensi."
     }
   },
   {
@@ -1870,50 +1782,6 @@
     }
   },
   {
-    "id": "the-further-mis-adventures-of-cliff-booth-netflix-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "The Further Mis-Adventures of Cliff Booth",
-      "es": "The Further Mis-Adventures of Cliff Booth",
-      "it": "The Further Mis-Adventures of Cliff Booth"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-23",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "Streaming premiere of The Further Mis-Adventures of Cliff Booth on Netflix.",
-      "es": "Estreno de The Further Mis-Adventures of Cliff Booth en Netflix.",
-      "it": "Debutto in streaming di The Further Mis-Adventures of Cliff Booth su Netflix."
-    }
-  },
-  {
-    "id": "artificial-2026",
-    "category": "Movie",
-    "localizedNames": {
-      "en": "Artificial",
-      "es": "Artificial",
-      "it": "Artificial"
-    },
-    "allDay": true,
-    "dueDate": "2026-12-25",
-    "icon": "film.fill",
-    "color": "purple",
-    "repeatEvent": "Never",
-    "notifications": false,
-    "primaryReminderSeconds": 0,
-    "secondaryReminderSeconds": null,
-    "localizedNotes": {
-      "en": "U.S. release of Artificial in select theaters.",
-      "es": "Estreno de Artificial en cines seleccionados de Estados Unidos.",
-      "it": "Uscita di Artificial in alcune sale statunitensi."
-    }
-  },
-  {
     "id": "karoshi-2027",
     "category": "Movie",
     "localizedNames": {
@@ -2505,6 +2373,204 @@
       "en": "The US Open singles main draw begins in New York and runs through September 12.",
       "es": "Los partidos de los cuadros principales de individuales se disputan en Nueva York hasta el 12 de septiembre.",
       "it": "Gli incontri dei tabelloni principali di singolare si disputano a New York fino al 12 settembre."
+    }
+  },
+  {
+    "id": "golden-globes-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "Golden Globes",
+      "es": "Globos de Oro",
+      "it": "Golden Globe"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-10",
+    "icon": "star.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The 84th Golden Globes ceremony takes place at the Beverly Hilton in Beverly Hills.",
+      "es": "La 84.ª edición de los Globos de Oro se celebra en el Beverly Hilton de Beverly Hills.",
+      "it": "La 84ª cerimonia dei Golden Globe si tiene al Beverly Hilton di Beverly Hills."
+    }
+  },
+  {
+    "id": "a-long-winter-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "A Long Winter",
+      "es": "A Long Winter",
+      "it": "A Long Winter"
+    },
+    "allDay": true,
+    "dueDate": "2027-01-22",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "A Long Winter opens in select U.S. theaters.",
+      "es": "A Long Winter se estrena en algunos cines de Estados Unidos.",
+      "it": "A Long Winter esce in alcune sale degli Stati Uniti."
+    }
+  },
+  {
+    "id": "everytime-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Everytime",
+      "es": "Everytime",
+      "it": "Everytime"
+    },
+    "allDay": true,
+    "dueDate": "2027-02-12",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Everytime opens in select U.S. theaters.",
+      "es": "Everytime se estrena en algunos cines de Estados Unidos.",
+      "it": "Everytime esce in alcune sale degli Stati Uniti."
+    }
+  },
+  {
+    "id": "daytona-500-2027",
+    "category": "Special Event",
+    "localizedNames": {
+      "en": "Daytona 500",
+      "es": "Daytona 500",
+      "it": "Daytona 500"
+    },
+    "allDay": true,
+    "dueDate": "2027-02-21",
+    "icon": "sportscourt.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The NASCAR Cup Series race takes place at Daytona International Speedway in Florida.",
+      "es": "La carrera de la NASCAR Cup Series se disputa en el Daytona International Speedway de Florida.",
+      "it": "La gara della NASCAR Cup Series si disputa al Daytona International Speedway, in Florida."
+    }
+  },
+  {
+    "id": "the-duskbloods-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "The Duskbloods",
+      "es": "The Duskbloods",
+      "it": "The Duskbloods"
+    },
+    "allDay": true,
+    "dueDate": "2027-03-18",
+    "icon": "gamecontroller.fill",
+    "color": "red",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The Duskbloods launches on Nintendo Switch 2.",
+      "es": "The Duskbloods llega a Nintendo Switch 2.",
+      "it": "The Duskbloods esce per Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "panic-carefully-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Panic Carefully",
+      "es": "Panic Carefully",
+      "it": "Panic Carefully"
+    },
+    "allDay": true,
+    "dueDate": "2027-04-09",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Panic Carefully opens in North American theaters.",
+      "es": "Panic Carefully se estrena en los cines de Norteamérica.",
+      "it": "Panic Carefully esce nelle sale del Nord America."
+    }
+  },
+  {
+    "id": "injustice-3-2027",
+    "category": "Game",
+    "localizedNames": {
+      "en": "Injustice 3",
+      "es": "Injustice 3",
+      "it": "Injustice 3"
+    },
+    "allDay": true,
+    "dueDate": "2027-04-27",
+    "icon": "gamecontroller.fill",
+    "color": "blue",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "Injustice 3 launches on PlayStation 5 and Nintendo Switch 2.",
+      "es": "Injustice 3 llega a PlayStation 5 y Nintendo Switch 2.",
+      "it": "Injustice 3 esce per PlayStation 5 e Nintendo Switch 2."
+    }
+  },
+  {
+    "id": "the-resurrection-of-the-christ-part-one-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "The Resurrection of the Christ: Part One",
+      "es": "The Resurrection of the Christ: Part One",
+      "it": "The Resurrection of the Christ: Part One"
+    },
+    "allDay": true,
+    "dueDate": "2027-05-06",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The Resurrection of the Christ: Part One opens in U.S. theaters.",
+      "es": "The Resurrection of the Christ: Part One se estrena en los cines de Estados Unidos.",
+      "it": "The Resurrection of the Christ: Part One esce nelle sale degli Stati Uniti."
+    }
+  },
+  {
+    "id": "the-comebacker-2027",
+    "category": "Movie",
+    "localizedNames": {
+      "en": "The Comebacker",
+      "es": "The Comebacker",
+      "it": "The Comebacker"
+    },
+    "allDay": true,
+    "dueDate": "2027-07-30",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The Comebacker opens in U.S. theaters.",
+      "es": "The Comebacker se estrena en los cines de Estados Unidos.",
+      "it": "The Comebacker esce nelle sale degli Stati Uniti."
     }
   }
 ]
