@@ -2572,5 +2572,93 @@
       "es": "The Comebacker se estrena en los cines de Estados Unidos.",
       "it": "The Comebacker esce nelle sale degli Stati Uniti."
     }
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "You Can See Everything",
+      "es": "You Can See Everything",
+      "it": "You Can See Everything"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-30",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of You Can See Everything.",
+      "es": "El estreno cinematográfico previsto de You Can See Everything.",
+      "it": "L'uscita cinematografica prevista di You Can See Everything."
+    },
+    "id": "you-can-see-everything-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "Family Holiday",
+      "es": "Family Holiday",
+      "it": "Family Holiday"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-31",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of Family Holiday.",
+      "es": "El estreno cinematográfico previsto de Family Holiday.",
+      "it": "L'uscita cinematografica prevista di Family Holiday."
+    },
+    "id": "family-holiday-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "The Breath of Freedom",
+      "es": "The Breath of Freedom",
+      "it": "The Breath of Freedom"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-31",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of The Breath of Freedom.",
+      "es": "El estreno cinematográfico previsto de The Breath of Freedom.",
+      "it": "L'uscita cinematografica prevista di The Breath of Freedom."
+    },
+    "id": "the-breath-of-freedom-2026"
+  },
+  {
+    "category": "Movie",
+    "localizedNames": {
+      "en": "The Electric Kiss",
+      "es": "The Electric Kiss",
+      "it": "The Electric Kiss"
+    },
+    "allDay": true,
+    "dueDate": "2026-12-31",
+    "icon": "film.fill",
+    "color": "purple",
+    "repeatEvent": "Never",
+    "notifications": false,
+    "primaryReminderSeconds": 0,
+    "secondaryReminderSeconds": null,
+    "localizedNotes": {
+      "en": "The scheduled theatrical release of The Electric Kiss.",
+      "es": "El estreno cinematográfico previsto de The Electric Kiss.",
+      "it": "L'uscita cinematografica prevista di The Electric Kiss."
+    },
+    "id": "the-electric-kiss-2026"
   }
 ]
